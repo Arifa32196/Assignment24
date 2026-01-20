@@ -1,0 +1,122 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.container{
+    width: 100%;
+    height: 100vh;
+    /*background-color: #9E2A3A;*/
+    padding: 10px;
+    background-image: linear-gradient(to bottom, #fd4a4a, darkblue);
+}
+/*.to-do img{*/
+/*    color: #fff;*/
+/*    height: 70px;*/
+/*    margin-left: 10px;*/
+/*    width: 70px;*/
+/*}*/
+.to-do{
+    width: 100%;
+    max-width: 540px;
+    background-color: #102851;
+    margin: 100px auto 20px;
+    padding: 40px 30px 70px;
+    border-radius: 20px;
+}
+.to-do:hover{
+    transform: scale(1.05);
+    box-shadow: 0 15px 30px rgba(90, 105, 81, 0.25);
+}
+.to-do h2{
+    font-family: monospace;
+    color: #E8F9FD;
+    font-weight: bold;
+    font-size: 30px;
+    justify-content: center;
+    align-items: center;
+    margin-bottom:10px;
+    display: flex;
+}
+.row{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 20px;
+    margin-bottom: 25px;
+    /*height: 40px;*/
+    border-radius:30px;
+    background-color: #EEEEEE;
+}
+#input-box{
+    flex:1;
+    font-family: "Poppins",sans-serif;
+    border: none;
+    outline: none;
+    background-color: transparent;
+    padding-left: 10px;
+    font-size: 17px;
+}
+button{
+    font-family: "Poppins",sans-serif;
+    background-color: #F05454;
+    border: none;
+    outline: none;
+    padding: 16px 50px;
+    font-size: 18px;
+    cursor: pointer;
+    border-radius: 40px;
+}
+ul li{
+    list-style: none;
+    font-size:17px;
+    padding:12px 8px 12px 50px;
+    user-select: none;
+    cursor: pointer;
+    color: #EEEEEE;
+    position: relative;
+    font-family: "Poppins",sans-serif;
+}
+ul li::before{
+    content:'';
+    position: absolute;
+    height: 28px;
+    width: 28px;
+    border-radius: 50%;
+    background-color: white;
+    top: 50%;
+    left: 12px;
+    transform: translateY(-50%);
+    cursor: pointer;
+}
+ul li.checked{
+    color: #f6f4f4;
+    font-weight: bold;
+    text-decoration: line-through;
+}
+ul li.checked::before{
+    background-image: url(https://cdn-icons-png.flaticon.com/512/7079/7079911.png);
+    background-size: cover;
+    background-position: center;
+    background-color: transparent;
+}
+ul li span{
+    position: absolute;
+    right: 10px;           /* space from the right edge */
+    top: 50%;              /* center vertically */
+    transform: translateY(-50%); /* perfectly center vertically */
+    height: 28px;
+    width: 28px;
+    display: flex;         /* center the "×" */
+    align-items: center;
+    justify-content: center;
+    font-size: 23px;
+    cursor: pointer;
+    color: #fff;
+
+}
+ul li span:hover{
+    background-color: #F05454; /* red background */
+    border-radius: 50%;         /* circular button */
+    transition: 0.3s;           /* smooth hover effect */
+}
